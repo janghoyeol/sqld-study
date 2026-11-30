@@ -21,6 +21,8 @@
 | 환기 20문항 | 전체 범위 약점 위주 · PIVOT 3질문 · 거꾸로 기억한 규칙 | [review-20.md](review-20.md) |
 | 모의고사 2회 | 실제 복원 문제 스타일 50문항 90분 (문제마다 표 따로) | [mock-exam-2.md](mock-exam-2.md) |
 | 모의고사 2회 채점 | 정답·틀린 문제·처음 맞힌 약점·PIVOT 다시 | [mock-exam-2-review.md](mock-exam-2-review.md) |
+| JOIN·집합 연산 | 행 수(곱하기) · NULL · INTERSECT vs JOIN · 차집합 3가지 | [join-setops-drill.md](join-setops-drill.md) · [join-setops-review.md](join-setops-review.md) |
+| 조건 위치 | LEFT JOIN ON vs WHERE · (+) · 집합 연산 WHERE | [join-conditions.md](join-conditions.md) |
 
 ## 점수 변화
 | 날짜 | 시험 | 결과 |
@@ -44,3 +46,5 @@
 | 11-21 | **모의고사 1회 (50문항, 84분)** | **35/50 = 70점 합격선** |
 | 11-24 | 환기 20문항 (26분) | 13/20 |
 | 11-28 | **모의고사 2회 (복원 스타일, 90분)** | **36/50 = 72점 합격** |
+| 11-30 | JOIN·집합 연산 12문항 (60분) | 10/12 |
+| 11-30 | 조건 위치 확인 5문항 | **5/5** |
